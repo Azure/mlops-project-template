@@ -8,7 +8,7 @@ rouge_score==0.0.4
 sentencepiece==0.1.96
 
 # for metrics reporting/plotting
-mlflow==2.18.0
+mlflow==3.18.0
 azureml-mlflow==1.57.0
 # matplotlib==3.5.2
 # tqdm==4.64.0
