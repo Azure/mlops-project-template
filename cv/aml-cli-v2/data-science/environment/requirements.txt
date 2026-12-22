@@ -11,4 +11,4 @@ tqdm==4.67.0
 psutil==6.1.0
 
 # for unit testing
-pytest==8.3.3
+pytest==9.0.3
