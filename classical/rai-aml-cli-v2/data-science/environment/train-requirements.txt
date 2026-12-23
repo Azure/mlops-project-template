@@ -1,5 +1,5 @@
 azureml-mlflow==1.38.0
-pyarrow==10.0.0
+pyarrow==14.0.1
 scikit-learn==0.24.1
 pandas==1.2.1
 joblib==1.2.0
