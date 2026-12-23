@@ -20,7 +20,7 @@ pytest==8.3.3
 # for azure ml SDK v2
 azure-ai-ml==1.21.1
 azure-common==1.1.28
-azure-core==1.32.0
+azure-core==1.38.0
 azure-identity==1.19.0
 azure-mgmt-core==1.5.0
 azure-storage-blob==12.23.1
